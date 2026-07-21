@@ -62,24 +62,23 @@ gh release create v0.1.0 "dist/Handy-OCR-0.1.0.zip" --title "Handy OCR 0.1.0"
 Register the remote repository as a custom tap and install Handy OCR:
 
 ```sh
-brew tap YOUR_ACCOUNT/handy-ocr \
-  "https://github.com/YOUR_ACCOUNT/handy-ocr.git"
-brew install --cask YOUR_ACCOUNT/handy-ocr/handy-ocr
+brew tap maintain0404/handy-ocr \
+  "https://github.com/maintain0404/handy-ocr.git"
+brew install --cask maintain0404/handy-ocr/handy-ocr
 ```
 
-Replace the example GitHub URLs with your Git host's remote URL. Homebrew
-downloads the ZIP from the GitHub Release and copies `Handy OCR.app` to
+Homebrew downloads the ZIP from the GitHub Release and copies `Handy OCR.app` to
 `/Applications`; no Homebrew central registry is involved. To remove the app
 while keeping its shortcut setting, run:
 
 ```sh
-brew uninstall --cask YOUR_ACCOUNT/handy-ocr/handy-ocr
+brew uninstall --cask maintain0404/handy-ocr/handy-ocr
 ```
 
 To also remove the saved shortcut setting, run:
 
 ```sh
-brew uninstall --cask --zap YOUR_ACCOUNT/handy-ocr/handy-ocr
+brew uninstall --cask --zap maintain0404/handy-ocr/handy-ocr
 ```
 
 The packaging script synchronizes the Cask version and SHA-256 checksum with
