@@ -1,0 +1,18 @@
+[package]
+name = "handy-ocr"
+version = "0.1.0"
+edition = "2024"
+description = "A macOS menu bar app that captures a region and copies recognized text."
+license = "MIT"
+build = "build.rs"
+
+[dependencies]
+global-hotkey = "0.8.0"
+tao = "0.35.3"
+tray-icon = "0.24.1"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+
