@@ -2,9 +2,9 @@
 set -euo pipefail
 
 PROJECT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-APP_VERSION="$(awk -F '"' '/^version = / { print $2; exit }' "$PROJECT_DIR/Cargo.toml")"
+APP_VERSION="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$PROJECT_DIR/resources/Info.plist")"
 if [[ -z "$APP_VERSION" ]]; then
-  echo "Could not determine the app version from Cargo.toml." >&2
+  echo "Could not determine the app version from Info.plist." >&2
   exit 1
 fi
 APP_BUNDLE="$PROJECT_DIR/dist/Handy OCR.app"

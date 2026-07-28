@@ -20,7 +20,6 @@ result to the clipboard.
 
 - macOS 13 or later
 - Apple Silicon or Intel Mac
-- Rust toolchain
 - Xcode or Xcode Command Line Tools
 
 ## Build
@@ -28,7 +27,7 @@ result to the clipboard.
 Development build:
 
 ```sh
-cargo build
+swift build
 ```
 
 Build the executable app bundle:
@@ -100,5 +99,5 @@ Security → Screen & System Audio Recording** and enable Handy OCR.
 ## Test
 
 ```sh
-cargo test
+swift test
 ```

@@ -7,7 +7,7 @@
     <key>CFBundleDisplayName</key>
     <string>Handy OCR</string>
     <key>CFBundleExecutable</key>
-    <string>handy-ocr</string>
+    <string>HandyOCR</string>
     <key>CFBundleIdentifier</key>
     <string>com.handyocr.app</string>
     <key>CFBundleInfoDictionaryVersion</key>

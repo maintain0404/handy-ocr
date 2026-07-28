@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300">
-  <rect width="100%" height="100%" fill="white"/>
-  <text x="50" y="120" font-family="Arial, sans-serif" font-size="64" fill="black">
-    Handy OCR 123
-  </text>
-  <text x="50" y="220" font-family="Apple SD Gothic Neo, sans-serif" font-size="58" fill="black">
-    텍스트 인식 테스트
-  </text>
-</svg>

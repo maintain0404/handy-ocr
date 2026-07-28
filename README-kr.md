@@ -18,7 +18,6 @@ Handy OCR은 전역 단축키로 macOS 영역 캡처를 시작하고, Apple Visi
 
 - macOS 13 이상
 - Apple Silicon 또는 Intel Mac
-- Rust toolchain
 - Xcode Command Line Tools 또는 Xcode
 
 ## 빌드
@@ -26,7 +25,7 @@ Handy OCR은 전역 단축키로 macOS 영역 캡처를 시작하고, Apple Visi
 개발 빌드:
 
 ```sh
-cargo build
+swift build
 ```
 
 실행 가능한 앱 번들 생성:
@@ -52,5 +51,5 @@ chmod +x scripts/build-app.sh
 ## 테스트
 
 ```sh
-cargo test
+swift test
 ```
