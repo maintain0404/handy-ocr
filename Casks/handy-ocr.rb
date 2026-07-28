@@ -1,6 +1,6 @@
 cask "handy-ocr" do
-  version "0.1.0"
-  sha256 "159fa3570e147d7fe9625a073e0545b447be3bd5c060c03c4ab293a71171edcb"
+  version "0.1.1"
+  sha256 "2150b3e7fe8b1903f234bc96886db54acf0420a5fb8efbe7d60f16918f53cccd"
 
   url "https://github.com/maintain0404/handy-ocr/releases/download/v#{version}/Handy-OCR-#{version}.zip"
   name "Handy OCR"
